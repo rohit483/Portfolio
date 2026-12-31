@@ -47,6 +47,34 @@ body {
     padding: 0 30px;
 }
 
+.legal-page {
+    max-width: 900px;
+}
+
+.legal-content {
+    padding: 20px 0;
+}
+
+.legal-content h1 {
+    margin-bottom: 20px;
+}
+
+.legal-content h2 {
+    margin-top: 36px;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    text-align: left;
+}
+
+.legal-content ul {
+    margin: 0 0 20px 24px;
+    color: var(--text-secondary);
+}
+
+.legal-content li {
+    margin-bottom: 8px;
+}
+
 /* Grid System */
 .grid-container {
     display: grid;
